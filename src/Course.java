@@ -1,3 +1,4 @@
+package src;
 public class Course {
     private String course_name;
     private String instructor;
@@ -23,7 +24,7 @@ public class Course {
         return (sum/this.students.length);
     }
     
-    public Student highest_credit_Student(){
+    public Student highest_credit_student(){
         int max = 0;
         int index_ofmax = 0;
         for(int i = 0; i < this.students.length; i++){

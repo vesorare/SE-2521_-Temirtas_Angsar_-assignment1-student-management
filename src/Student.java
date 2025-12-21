@@ -1,8 +1,9 @@
+package src;
 class Student{
     private String name;
     private int id;
     private String major;
-    private float gpa;
+    private double gpa;
     private int credits;
 
     Student(String name, int id, String major){
@@ -34,10 +35,10 @@ class Student{
         this.major = new_major;
     }
 
-    public float get_gpa(){
+    public double get_gpa(){
         return this.gpa;
     }
-    public void set_gpa(float new_gpa){
+    public void set_gpa(double new_gpa){
         this.gpa = new_gpa;
     }
 
@@ -61,11 +62,11 @@ class Student{
         }
     }
 
-    public String to_string(){
-        return "Name: " + this.name + "\n"
-            + "ID: " + this.id + "\n" 
-            + "Major: " + this.major + "\n" 
-            + "GPA: " + this.gpa  + "\n" 
-            + "Credits: " + this.credits;
+    public String to_string(Student s){
+        return "Name: " + s.name + "\n"
+            + "ID: " + s.id + "\n" 
+            + "Major: " + s.major + "\n" 
+            + "GPA: " + s.gpa  + "\n" 
+            + "Credits: " + s.credits;
     }
 }
